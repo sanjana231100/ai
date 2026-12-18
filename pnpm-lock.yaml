@@ -906,6 +906,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
     devDependencies:
+      '@smithy/eventstream-codec':
+        specifier: ^4.3.3
+        version: 4.5.2
+      '@smithy/util-utf8':
+        specifier: ^4.3.3
+        version: 4.5.2
       '@types/node':
         specifier: 22.19.19
         version: 22.19.19
