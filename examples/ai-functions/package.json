@@ -126,6 +126,8 @@
     "lint:types": "cd ../.. && oxlint --type-aware examples/ai-functions"
   },
   "devDependencies": {
+    "@smithy/eventstream-codec": "^4.3.3",
+    "@smithy/util-utf8": "^4.3.3",
     "@types/node": "22.19.19",
     "@types/ws": "^8.5.13",
     "@typescript/native": "npm:typescript@7.0.2",
